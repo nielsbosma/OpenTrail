@@ -23,9 +23,9 @@
     "stack:fresh": "docker compose --profile prod down -v && docker compose --profile prod up -d --build --wait"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
-    "@types/node": "^24.19.2",
-    "concurrently": "^10.0.7",
+    "@biomejs/biome": "^2.6.10",
+    "@types/node": "^24.19.4",
+    "concurrently": "^10.1.0",
     "typescript": "^7.0.2"
   }
 }
