@@ -18,11 +18,11 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "dependencies": {
-    "@rrweb/rrweb-plugin-console-record": "2.2.2",
-    "rrweb": "2.2.2",
+    "@rrweb/rrweb-plugin-console-record": "2.3.1",
+    "rrweb": "2.3.1",
     "web-vitals": "6.2.3"
   },
   "devDependencies": {
-    "vite": "^8.3.8"
+    "vite": "^8.4.1"
   }
 }
